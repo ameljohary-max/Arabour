@@ -1338,3 +1338,463 @@ footer {
     min-height: calc(100vh - var(--header-shrink-height));
     box-sizing: border-box;
 }
+/* ============================================================
+   Benaa single-plan landing + policy pages (Dec 2026)
+   ============================================================ */
+
+/* وصف قصير تحت عنوان السكشن */
+.section-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    max-width: 720px;
+    margin: -6px auto 32px;
+    font-size: 1.02rem;
+    line-height: 1.85;
+}
+
+/* كارت واحد بس في منتصف الصفحة */
+.pricing-grid.single {
+    grid-template-columns: minmax(0, 420px) !important;
+    justify-content: center !important;
+    max-width: 420px !important;
+}
+
+.pricing-grid.single .price-card {
+    max-width: 100% !important;
+    min-height: auto;
+}
+
+/* شارة طويلة (ساعات الدراسة) */
+.price-badge.long {
+    font-size: 0.82rem;
+    line-height: 1.55;
+    border-radius: 16px;
+    padding: 9px 16px;
+    white-space: normal;
+    max-width: 100%;
+}
+
+.price-note {
+    margin: 16px 0 0;
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.75;
+}
+
+#benaaTrialBtn {
+    text-decoration: none;
+}
+
+/* أيقونة واتساب متتقلبش في العربي */
+html[dir="rtl"] #benaaTrialBtn i {
+    transform: none;
+}
+
+/* ===== الفوتر ===== */
+footer .footer-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px 90px;
+    max-width: 900px;
+    margin: 0 auto 22px;
+    text-align: center;
+}
+
+footer .footer-col h3 {
+    color: var(--gold-bright);
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+footer .footer-col p {
+    font-size: 0.9rem;
+    line-height: 1.9;
+    margin-bottom: 6px;
+    color: var(--text-muted);
+}
+
+footer .footer-col p i {
+    color: var(--gold-bright);
+    margin-inline-end: 6px;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: var(--text-light);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--gold-bright);
+    text-decoration: underline;
+}
+
+footer .ph {
+    color: var(--gold-bright);
+    border-bottom: 1px dashed rgba(212, 175, 55, 0.6);
+    padding-bottom: 1px;
+}
+
+.footer-rights {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    margin-top: 8px;
+}
+
+@media (max-width: 768px) {
+    footer .footer-inner {
+        gap: 22px;
+    }
+
+    .pricing-grid.single {
+        grid-template-columns: minmax(0, 100%) !important;
+        max-width: 100% !important;
+    }
+}
+
+/* ===== صفحات السياسات (الاسترجاع / الشروط) ===== */
+.policy-header {
+    background-color: rgba(15, 35, 49, 0.9);
+    backdrop-filter: blur(10px);
+    border-bottom: 2px solid rgba(169, 130, 38, 0.3);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 10px 24px;
+    flex-wrap: wrap;
+}
+
+html[dir="rtl"] .policy-header {
+    flex-direction: row-reverse;
+}
+
+.policy-header .logo-img {
+    height: 46px !important;
+    width: auto !important;
+}
+
+.policy-back {
+    color: var(--text-light);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border: 1px solid rgba(212, 175, 55, 0.5);
+    border-radius: 30px;
+    padding: 7px 16px;
+}
+
+.policy-back:hover {
+    background: var(--gold-primary);
+    color: var(--bg-dark);
+}
+
+.policy-main {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 45px 20px 70px;
+    width: 100%;
+}
+
+.policy-main h1 {
+    text-align: center;
+    font-size: clamp(1.6rem, 4.5vw, 2.2rem);
+    color: var(--gold-bright);
+    margin-bottom: 8px;
+    font-family: 'Cairo', sans-serif;
+}
+
+.policy-updated {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    margin-bottom: 32px;
+}
+
+.policy-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(212, 175, 55, 0.18);
+    border-radius: 16px;
+    padding: 26px 24px;
+    margin-bottom: 20px;
+}
+
+.policy-card h2 {
+    color: var(--gold-bright);
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+    font-family: 'Cairo', sans-serif;
+}
+
+.policy-card p,
+.policy-card li {
+    font-size: 0.95rem;
+    line-height: 1.95;
+    color: #dbe4ec;
+}
+
+.policy-card p + p {
+    margin-top: 10px;
+}
+
+.policy-card ul {
+    margin: 10px 0 4px 22px;
+    padding-left: 0;
+}
+
+html[dir="rtl"] .policy-card ul {
+    margin: 10px 22px 4px 0;
+}
+
+.policy-card li {
+    margin-bottom: 8px;
+}
+
+.policy-card strong {
+    color: var(--gold-bright);
+    font-weight: 700;
+}
+
+.policy-card a {
+    color: var(--gold-bright);
+}
+
+.policy-en {
+    direction: ltr;
+    text-align: left;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.policy-en h1,
+.policy-en h2 {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.policy-sep {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    margin: 40px 0 26px;
+    color: var(--gold-primary);
+    font-size: 0.8rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.policy-sep::before,
+.policy-sep::after {
+    content: '';
+    height: 1px;
+    flex: 1;
+    background: linear-gradient(to right, transparent, rgba(212, 175, 55, 0.45), transparent);
+}
+
+.policy-contact {
+    background: rgba(22, 50, 70, 0.85);
+    border: 1px solid rgba(212, 175, 55, 0.25);
+    border-radius: 16px;
+    padding: 22px 24px;
+    margin-top: 8px;
+}
+
+.policy-contact h2 {
+    color: var(--gold-bright);
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+}
+
+.policy-contact p {
+    font-size: 0.92rem;
+    line-height: 1.95;
+    color: var(--text-muted);
+}
+
+.policy-contact a {
+    color: var(--text-light);
+}
+
+@media (max-width: 768px) {
+    .policy-main {
+        padding: 30px 16px 55px;
+    }
+
+    .policy-card {
+        padding: 20px 16px;
+    }
+}
+
+/* placeholder للنصوص الناقصة (الإيميل/العنوان) */
+.ph {
+    color: var(--gold-bright);
+    border-bottom: 1px dashed rgba(212, 175, 55, 0.6);
+    padding-bottom: 1px;
+}
+
+/* مسافة بسيطة بين السعر والعملة */
+.new-price .cycle {
+    margin-inline-start: 4px;
+}
+
+/* من غير كارت واحد بس، مش محتاجين السكشن ياخد الشاشة كلها */
+#pricing {
+    min-height: auto;
+}
+
+/* الأرقام تفضل LTR جوه النص العربي */
+.num {
+    direction: ltr;
+    unicode-bidi: isolate;
+    display: inline-block;
+}
+
+/* ============================================================
+   نافيجيشن الصفحات + صفحات الموقع (ديسمبر 2026)
+   ============================================================ */
+
+header nav {
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 0 4px;
+}
+
+header nav::-webkit-scrollbar {
+    display: none;
+}
+
+header nav a {
+    white-space: nowrap;
+}
+
+header nav a.active {
+    color: var(--gold-bright);
+    border-bottom-color: var(--gold-bright);
+}
+
+.cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.cta-row .book-btn {
+    width: auto;
+    min-width: 250px;
+    padding: 15px 28px;
+    text-decoration: none;
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    max-width: 950px;
+    margin: 10px auto 0;
+}
+
+.step-card {
+    background: var(--bg-card);
+    border: 1px solid rgba(212, 175, 55, 0.18);
+    border-radius: 16px;
+    padding: 26px 20px;
+    text-align: center;
+}
+
+.step-num {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold-primary));
+    color: var(--bg-dark);
+    font-weight: 900;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 14px;
+}
+
+.step-card h3 {
+    font-size: 1.05rem;
+    margin-bottom: 8px;
+    color: var(--text-light);
+}
+
+.step-card p {
+    color: var(--text-muted);
+    font-size: 0.93rem;
+    line-height: 1.85;
+}
+
+@media (max-width: 900px) {
+    header {
+        padding: 0 14px !important;
+    }
+
+    header nav a {
+        font-size: 12.5px !important;
+        margin: 0 7px !important;
+    }
+
+    .logo-text-wrapper {
+        display: none;
+    }
+
+    .cta-row .book-btn {
+        min-width: 0;
+        width: 100%;
+    }
+}
+
+/* أيقونات الأزرار متتقلبش في العربي (واتساب/معلومات) */
+html[dir="rtl"] .book-btn i,
+html[dir="rtl"] .book-btn:hover i {
+    transform: none;
+}
+
+/* موبايل: الهيدر يبقى سطرين — اللوجو فوق والقايمة تحته */
+@media (max-width: 900px) {
+    header {
+        height: auto !important;
+        padding: 10px 12px !important;
+        flex-wrap: wrap;
+        row-gap: 6px;
+    }
+
+    header.shrinked {
+        height: auto !important;
+    }
+
+    header nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        row-gap: 2px;
+        overflow: visible;
+    }
+
+    header nav a {
+        font-size: 12.5px !important;
+        margin: 0 6px !important;
+    }
+}
+
+@media (max-width: 900px) {
+
+    html[dir="rtl"] header,
+    header {
+        flex-direction: column !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+}

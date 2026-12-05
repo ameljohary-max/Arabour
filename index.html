@@ -1,24 +1,22 @@
 <!DOCTYPE html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arabour Academy | Learn Quran & Arabic Online</title>
-
-    <!-- تم تحديث الأيقونة لتطابق الشعار الفعلي logo.png -->
+    <title>أكاديمية أربور | تعليم القرآن والعربية أونلاين</title>
+    <meta name="description" content="أكاديمية أربور: تعليم أونلاين في القرآن الكريم والتجويد واللغة العربية والعلوم الشرعية، وبرنامج بناء للأطفال من 5 إلى 15 سنة.">
     <link rel="icon" type="image/png" href="logo.png">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
         href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;900&family=Cinzel:wght@700&family=Plus+Jakarta+Sans:wght@500;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <link rel="stylesheet" href="style.css?v=5.0">
+    <link rel="stylesheet" href="style.css?v=6.0">
 </head>
 
-<body>
+<body class="lang-ar">
 
     <!-- ====== طبقة الخلفية الإسلامية المتحركة ====== -->
     <div class="islamic-bg-layer" aria-hidden="true"></div>
@@ -36,50 +34,37 @@
     </div>
 
     <header id="mainHeader">
-        <a href="#" class="logo-container">
-            <!-- تم التحديث إلى logo.png الفعلي المرفق -->
-            <img src="logo.png" alt="Arabour Academy Logo" class="logo-img" id="logoImg">
+        <a href="index.html" class="logo-container">
+            <img src="logo.png" alt="شعار أكاديمية أربور" class="logo-img" id="logoImg">
             <div class="logo-text-wrapper" id="logoTextWrapper">
                 <div class="logo-text">ARABOUR</div>
                 <div class="logo-sub">Academy</div>
             </div>
         </a>
 
-
-        <div class="custom-dropdown" id="langDropdown">
-            <button class="dropdown-btn" onclick="toggleDropdown()">
-                <i class="fas fa-globe"></i>
-                <span id="currentLangText">English</span>
-                <i class="fas fa-chevron-down"></i>
-            </button>
-            <div class="dropdown-menu">
-                <div onclick="selectLanguage('en')">English</div>
-                <div onclick="selectLanguage('ar')">العربية</div>
-                <div onclick="selectLanguage('ru')">Русский</div>
-                <div onclick="selectLanguage('fr')">Français</div>
-                <div onclick="selectLanguage('de')">Deutsch</div>
-                <div onclick="selectLanguage('tr')">Türkçe</div>
-                <div onclick="selectLanguage('es')">Español</div>
-            </div>
-        </div>
+        <nav>
+            <a href="index.html" class="active">الرئيسية</a>
+            <a href="benaa.html">برنامج بناء</a>
+            <a href="trial.html">احجز حصة تجريبية</a>
+            <a href="refund.html">الاسترجاع والاستبدال</a>
+            <a href="terms.html">الشروط والأحكام</a>
+        </nav>
     </header>
 
-    <!-- توحيد رقم الواتساب العائم -->
-    <a href="https://wa.me/201070487205" target="_blank" class="floating-whatsapp">
+    <a href="https://wa.me/201070487205" target="_blank" rel="noopener" class="floating-whatsapp" aria-label="واتساب">
         <i class="fab fa-whatsapp"></i>
     </a>
 
     <main style="flex: 1;">
 
         <section class="hero" id="home">
-            <h1 id="heroTitle">Speak Arabic | Live The Quran</h1>
-            <p id="heroDesc">Premium online education in Holy Quran, Arabic Language, and Islamic Studies taught by
-                expert native Egyptian tutors with rich experience.</p>
+            <h1>تحدث العربية | وعش مع القرآن</h1>
+            <p>تعليم أونلاين متميز في القرآن الكريم، اللغة العربية، والدراسات الإسلامية على يد معلمين مصريين خبراء
+                ومتخصصين.</p>
         </section>
 
         <section id="about">
-            <h2 class="section-title" id="servicesTitle">Our <span>Core Programs</span></h2>
-            <!-- Animated Islamic Divider -->
+            <h2 class="section-title">برامجنا <span>الرئيسية</span></h2>
             <svg class="islamic-divider-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 40" aria-hidden="true">
                 <defs>
                     <linearGradient id="gA" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -133,25 +118,24 @@
             <div class="services-grid">
                 <div class="service-card">
                     <i class="fas fa-book-open"></i>
-                    <h3 id="s1Title">Arabic Language</h3>
-                    <p id="s1Desc">From alphabet basics to full fluency with custom structured plans.</p>
+                    <h3>اللغة العربية</h3>
+                    <p>من أساسيات الحروف حتى الطلاقة الكاملة وفق خطط دراسية مخصصة.</p>
                 </div>
                 <div class="service-card">
                     <i class="fas fa-quran"></i>
-                    <h3 id="s2Title">Holy Quran & Tajweed</h3>
-                    <p id="s2Desc">Proper recitation mechanics and structured memorization tracks.</p>
+                    <h3>القرآن الكريم والتجويد</h3>
+                    <p>إتقان مخارج الحروف وآليات التلاوة الصحيحة ومسارات حفظ منظمة.</p>
                 </div>
                 <div class="service-card">
                     <i class="fas fa-mosque"></i>
-                    <h3 id="s3Title">Islamic Studies</h3>
-                    <p id="s3Desc">Essential foundation in Fiqh, Seerah, and Aqeedah for daily life.</p>
+                    <h3>الدراسات الإسلامية</h3>
+                    <p>تأسيس جوهري في الفقه، السيرة النبوية، والعقيدة للحياة اليومية.</p>
                 </div>
             </div>
         </section>
 
-        <section id="pricing">
-            <h2 class="section-title" id="pricingTitle">Flexible <span>Monthly Subscriptions</span></h2>
-            <!-- Animated Islamic Divider -->
+        <section id="benaa-cta">
+            <h2 class="section-title">برنامج <span>بناء</span></h2>
             <svg class="islamic-divider-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 40" aria-hidden="true">
                 <defs>
                     <linearGradient id="gB" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -201,202 +185,36 @@
                         repeatCount="indefinite" />
                 </polygon>
             </svg>
+            <p class="section-subtitle">برنامج بناء للأطفال من 5 إلى 15 سنة: 8 حصص فردية شهرياً، و4 ساعات متابعة
+                جماعية مجانية، وتقرير شهري لمستوى الطفل.</p>
 
-            <div class="pricing-feature-bar">
-                <div class="pricing-feature-item">
-                    <i class="fas fa-book-open"></i>
-                    <span id="featLearnAnytime">Learn Anytime</span>
-                </div>
-                <div class="pricing-feature-item">
-                    <i class="fas fa-user-graduate"></i>
-                    <span id="featExpertTutors">Expert Tutors</span>
-                </div>
-                <div class="pricing-feature-item">
-                    <i class="fas fa-chart-line"></i>
-                    <span id="featRealResults">Real Results</span>
-                </div>
-            </div>
-
-            <div class="currency-switcher" id="currencySwitcher">
-                <button type="button" class="currency-btn active" data-currency="gbp" onclick="setCurrency('gbp')">£
-                    GBP</button>
-                <button type="button" class="currency-btn" data-currency="usd" onclick="setCurrency('usd')">$
-                    USD</button>
-                <button type="button" class="currency-btn" data-currency="eur" onclick="setCurrency('eur')">€
-                    EUR</button>
-            </div>
-
-            <div class="pricing-grid">
-                <!-- Starter Plan -->
-                <div class="price-card">
-                    <div class="plan-name" id="p1Name">Starter Plan</div>
-                    <div class="new-price"><span id="p1NewPrice">£64</span><span class="cycle" id="p1Cycle">/mo</span>
-                    </div>
-                    <div class="price-badge" id="p1Hourly">£8 per lesson</div>
-
-                    <ul class="features">
-                        <li><i class="fas fa-check"></i> <span id="p1F1"><span class="feature-highlight">8</span> Live
-                                Classes / Month</span></li>
-                        <li><i class="fas fa-check"></i> <span id="p1F2"><span class="feature-highlight">45</span>
-                                Minutes Per Class</span></li>
-                        <li><i class="fas fa-check"></i> <span id="p1F3">1-on-1 Individual Sessions</span></li>
-                        <li><i class="fas fa-check"></i> <span id="p1F4">Monthly Progress & Performance Reports</span>
-                        </li>
-                        <li><i class="fas fa-check"></i> <span id="p1F5">Expert Egyptian Tutors</span></li>
-                    </ul>
-                    <button class="book-btn" onclick="openBooking(document.getElementById('p1Name').innerText)">
-                        <span id="b1">Book Free Trial</span> <i class="fas fa-arrow-right"></i>
-                    </button>
-                </div>
-
-                <!-- Standard Plan -->
-                <div class="price-card featured">
-                    <div class="recommended-badge" id="p2Recommended">Best Value</div>
-                    <div class="plan-name" id="p2Name">Standard Plan</div>
-                    <div class="new-price"><span id="p2NewPrice">£80</span><span class="cycle" id="p2Cycle">/mo</span>
-                    </div>
-                    <div class="price-badge" id="p2Hourly">£10 per lesson</div>
-
-                    <ul class="features">
-                        <li><i class="fas fa-check"></i> <span id="p2F1"><span class="feature-highlight">8</span> Live
-                                Classes / Month</span></li>
-                        <li><i class="fas fa-check"></i> <span id="p2F2"><span class="feature-highlight">60</span>
-                                Minutes Full Hour</span></li>
-                        <li><i class="fas fa-check"></i> <span id="p2F3">1-on-1 Individual Sessions</span></li>
-                        <li><i class="fas fa-check"></i> <span id="p2F4">Monthly Progress & Performance Reports</span>
-                        </li>
-                        <li><i class="fas fa-check"></i> <span id="p2F5">Expert Egyptian Tutors</span></li>
-                    </ul>
-                    <button class="book-btn featured-btn"
-                        onclick="openBooking(document.getElementById('p2Name').innerText)">
-                        <span id="b2">Book Free Trial</span> <i class="fas fa-arrow-right"></i>
-                    </button>
-                </div>
-
-                <!-- Intensive Plan -->
-                <div class="price-card">
-                    <div class="plan-name" id="p3Name">Intensive Plan</div>
-                    <div class="new-price"><span id="p3NewPrice">£120</span><span class="cycle" id="p3Cycle">/mo</span>
-                    </div>
-                    <div class="price-badge" id="p3Hourly">£15 per lesson</div>
-
-                    <ul class="features">
-                        <li><i class="fas fa-check"></i> <span id="p3F1"><span class="feature-highlight">8</span> Live
-                                Classes / Month</span></li>
-                        <li><i class="fas fa-check"></i> <span id="p3F2"><span class="feature-highlight">90</span>
-                                Minutes Per Class</span></li>
-                        <li><i class="fas fa-check"></i> <span id="p3F3">1-on-1 Individual Sessions</span></li>
-                        <li><i class="fas fa-check"></i> <span id="p3F4">Monthly Progress & Performance Reports</span>
-                        </li>
-                        <li><i class="fas fa-check"></i> <span id="p3F5">Expert Egyptian Tutors</span></li>
-                    </ul>
-                    <button class="book-btn" onclick="openBooking(document.getElementById('p3Name').innerText)">
-                        <span id="b3">Book Free Trial</span> <i class="fas fa-arrow-right"></i>
-                    </button>
-                </div>
-            </div>
-            <div class="pricing-trust-bar">
-                <div class="pricing-trust-item">
-                    <i class="fas fa-shield-alt"></i>
-                    <span id="trustSatisfaction">100% Satisfaction Guaranteed</span>
-                </div>
-                <div class="pricing-trust-item">
-                    <i class="fas fa-calendar-check"></i>
-                    <span id="trustCancel">Cancel Anytime, No Commitment</span>
-                </div>
-                <div class="pricing-trust-item">
-                    <i class="fas fa-headset"></i>
-                    <span id="trustSupport">Priority Support, Always Here</span>
-                </div>
+            <div class="cta-row">
+                <a href="benaa.html" class="book-btn"><i class="fas fa-circle-info"></i> تفاصيل برنامج بناء</a>
+                <a href="trial.html" class="book-btn featured-btn"><i class="fab fa-whatsapp"></i> احجز حصة تجريبية
+                    مجانية</a>
             </div>
         </section>
 
     </main>
 
-    <div class="modal" id="bookingModal">
-        <div class="modal-content">
-            <span class="close-modal" onclick="closeBooking()">&times;</span>
-            <h2 id="modalHead" style="margin-bottom: 25px; text-align: center;">Registration Form</h2>
-            <form id="regForm" onsubmit="sendToWhatsApp(event)">
-                <input type="hidden" id="selectedPlan">
-                <input type="hidden" id="selectedPlanPrice">
-
-                <div class="form-group">
-                    <label id="lblStudentName">Student Full Name</label>
-                    <input type="text" id="studentName" required>
-                </div>
-                <div class="form-group">
-                    <label id="lblStudentAge">Student Age</label>
-                    <input type="number" id="studentAge" required>
-                </div>
-
-                <div class="form-group">
-                    <label id="lblCourses">Select Required Courses</label>
-                    <div class="custom-checkbox-grid">
-                        <label class="custom-checkbox-card" id="cardC1">
-                            <span id="lblC1">Arabic Language</span>
-                            <input type="checkbox" name="course" value="Arabic Language" id="c1"
-                                onchange="updateCheckboxStyle('c1', 'cardC1')">
-                            <span class="graphic-circle"><i class="fas fa-check"></i></span>
-                        </label>
-                        <label class="custom-checkbox-card" id="cardC2">
-                            <span id="lblC2">Holy Quran & Tajweed</span>
-                            <input type="checkbox" name="course" value="Holy Quran & Tajweed" id="c2"
-                                onchange="updateCheckboxStyle('c2', 'cardC2')">
-                            <span class="graphic-circle"><i class="fas fa-check"></i></span>
-                        </label>
-                        <label class="custom-checkbox-card" id="cardC3">
-                            <span id="lblC3">Islamic Studies</span>
-                            <input type="checkbox" name="course" value="Islamic Studies" id="c3"
-                                onchange="updateCheckboxStyle('c3', 'cardC3')">
-                            <span class="graphic-circle"><i class="fas fa-check"></i></span>
-                        </label>
-                    </div>
-                </div>
-
-                <div class="form-group">
-                    <label id="lblStudentLevel">Student Level & Previous Studies</label>
-                    <input type="text" id="studentLevel" placeholder="e.g., Beginner..." required>
-                </div>
-
-                <div class="form-group">
-                    <label id="lblCountry">Country</label>
-                    <input type="text" id="countryName" placeholder="e.g., Egypt" required>
-                </div>
-
-                <div class="form-group">
-                    <label id="lblState">State / Province</label>
-                    <input type="text" id="stateName" placeholder="e.g., Cairo" required>
-                </div>
-
-                <div class="form-group">
-                    <label id="lblParentName">Parent Name</label>
-                    <input type="text" id="parentName" required>
-                </div>
-                <div class="form-group">
-                    <label id="lblParentWhatsapp">Parent WhatsApp Number</label>
-                    <!-- إضافة معرف لتغيير الـ Placeholder تلقائياً -->
-                    <input type="tel" id="parentWhatsapp" placeholder="+1..." required>
-                </div>
-                <div class="form-group">
-                    <label id="lblParentEmail">Parent Email Address</label>
-                    <input type="email" id="parentEmail" required>
-                </div>
-
-                <div class="form-actions">
-                    <button type="submit" class="submit-btn">
-                        <i class="fab fa-whatsapp"></i> <span id="lblSubmit">Submit & Send</span>
-                    </button>
-                    <button type="button" class="reset-btn" onclick="clearForm()">
-                        <i class="fas fa-undo"></i> <span id="lblReset">Clear</span>
-                    </button>
-                </div>
-            </form>
-        </div>
-    </div>
-
     <footer>
-        <p>&copy; 2026 Arabour Academy. All rights reserved.</p>
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h3>تواصل معنا</h3>
+                <p><i class="fab fa-whatsapp"></i> واتساب / هاتف:
+                    <a class="num" href="https://wa.me/201070487205" target="_blank" rel="noopener">+20 107 048 7205</a></p>
+                <p><i class="fas fa-envelope"></i> البريد الإلكتروني:
+                    <a class="num" href="mailto:arabour.academy@gmail.com">arabour.academy@gmail.com</a></p>
+                <p><i class="fas fa-location-dot"></i> العنوان:
+                    الشرقية - مصر</p>
+            </div>
+            <div class="footer-col">
+                <h3>السياسات</h3>
+                <p><a href="refund.html">سياسة الاسترجاع والاستبدال</a></p>
+                <p><a href="terms.html">الشروط والأحكام</a></p>
+            </div>
+        </div>
+        <p class="footer-rights">&copy; 2026 أكاديمية أربور. جميع الحقوق محفوظة.</p>
     </footer>
 
     <script src="script.js"></script>
